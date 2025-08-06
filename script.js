@@ -23,7 +23,7 @@ function sendMessage() {
 
     if (!message) return;
 
-    fetch(scriptUrl, {
+    fetch("https://script.google.com/macros/s/AKfycbwnXURJt7Xqs2e8OqrAI76vcQZrFzLPKC_mWlj7xwbRGQQawqgYCyOQjDiQD9NaOa3K/exec", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ name, phone, message })
